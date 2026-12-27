@@ -1,5 +1,14 @@
 # awesome-trust-registries [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+## Featured Live x402 + MCP + A2A Autonomous Agent Suite
+
+- **[MetaFox Crypto Security, Polymarket Arbitrage & Quant Regime Suite](https://metafox.dev/openapi.json)** — Live 24/7 Triple-Protocol (`x402` Base/Solana USDC + `Streamable HTTP MCP` + `A2A Agent Card`) intelligence gateway (`dev.metafox/x402-crypto-intel` in Official MCP Registry):
+  - **Remote MCP Endpoint:** `https://metafox.dev/x402/mcp` (`claude mcp add --transport http metafox-crypto https://metafox.dev/x402/mcp`)
+  - **A2A Agent Card:** `https://metafox.dev/.well-known/agent-card.json`
+  - **x402 Discovery:** `https://metafox.dev/.well-known/x402`
+  - **Tools (`$0.04–$0.05 USDC/call`, no API key):** Solana SPL Rug & Liquidity Verdict, Base/EVM Smart Contract Honeypot Audit, Polymarket Multi-Outcome Underround Arbitrage Scanner, ChopShield 24h Volatility Execution Regime, and Full Multi-Chain Crypto Due-Diligence Agent.
+
+
 A curated list of trust registry systems and adjacent technology.
 
 Disclaimer: Not all protocols and models are interoperable. 
